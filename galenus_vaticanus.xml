@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Galenus Vaticanus</title>
+            <respStmt>
+               <resp>Transcription and TEI encoding</resp>
+               <name>David Lafage</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <p>Prepared for training purposes.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <country>Vatican City</country>
+                  <repository>Biblioteca Apostolica Vaticana</repository>
+                  <collection>Palatini latini</collection>
+                  <idno type="shelfmark">Pal. lat. 1088</idno>
+                  <idno type="URI">https://digi.vatlib.it/view/MSS_Pal.lat.1088</idno>
+                  <altIdentifier>
+                     <idno>C. 71/1551</idno>
+                  </altIdentifier>
+                  <msName>Collection of medical texts</msName>
+               </msIdentifier>
+               <msContents>
+                  <msItem>
+                     <locus>ff. 1r–26r</locus>
+                     <author>Claudius Galenus</author>
+                     <title>Ad Glauconem de medendi methodo.</title>
+                     <textLang mainLang="la">Latin</textLang>
+                     <note>
+                        Anonymous Latin translation of the Greek work.
+                        The version in this manuscript is incomplete and
+                        reworks Book I. This digital transcription covers
+                        an excerpt on acute fevers.
+                     </note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="codex">
+                     <supportDesc>
+                        <support>
+                           <material>Parchment</material>
+                        </support>
+                        <extent>
+                           121 numbered leaves, with two additional paper leaves
+                           at the front and one at the back.
+                           <dimensions type="leaf" unit="cm">
+                              <height>27.5</height>
+                              <width>21.5</width>
+                           </dimensions>
+                        </extent>
+                        <foliation>
+                           Modern foliation from 1 to 121, in the upper right
+                           corner of each recto.
+                        </foliation>
+                        <condition>Some leaves show water damage.</condition>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout>
+                           The written area measures about 19.5 × 15.5 cm.
+                           The text is generally written in one column of
+                           25 lines, with multiple columns on some leaves.
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <p>Carolingian minuscule by several hands, with headings in capitals.</p>
+                  </handDesc>
+                  <bindingDesc>
+                     <binding>
+                        <p>Binding dated 1780, with white parchment over pasteboard.</p>
+                     </binding>
+                  </bindingDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <origDate>Late ninth or early tenth century</origDate>
+                     <p>
+                        The place of production is uncertain. BStK Online
+                        proposes the Lyon area on palaeographical grounds.
+                        Heidelberg describes the manuscript as southern German.
+                     </p>
+                  </origin>
+                  <provenance>
+                     <p>
+                        Old High German glosses suggest that the manuscript
+                        was in a German-speaking region by the tenth century.
+                        It later belonged to the Bibliotheca Palatina in Heidelberg
+                        and was transferred to the Vatican Library in 1623.
+                     </p>
+                  </provenance>
+               </history>
+               <additional>
+                  <listBibl>
+                     <bibl>
+                        <ref target="https://glossen.germ-ling.uni-bamberg.de/bstk/806">BStK Online, no. 806</ref>
+                     </bibl>
+                     <bibl>
+                        <ref target="https://doi.org/10.11588/diglit.10041">Heidelberg University Library, digital facsimile</ref>
+                     </bibl>
+                     <bibl>
+                        <ref target="https://galenolatino.com/manoscritti.php?id=92&amp;l=c&amp;p=4">Galeno Latino, Pal. lat. 1088</ref>
+                     </bibl>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <facsimile>
+    <surface xml:id="facs_vat_1" corresp="#vat_img_0001">
+        <graphic url="facs_vat_1.jpg"/>
+    </surface>
+
+    <surface xml:id="facs_vat_2" corresp="#vat_img_0002">
+        <graphic url="facs_vat_2.jpg"/>
+    </surface>
+   </facsimile>
+  <text>
+      <body>
+         <pb xmlns="http://www.tei-c.org/ns/1.0" facs="#facs_vat_1" n="1"/>
+         <ab xmlns="http://www.tei-c.org/ns/1.0" facs="#facs_1_tr_1">
+            <lb facs="#facs_1_tr_1_tl_1" n="N001"/>NUNC INCIPIA¬
+            <lb facs="#facs_1_tr_1_tl_1" n="N002"/><choice><abbr>M̃</abbr><expan>M<ex>US</ex></expan></choice> DICERE DE SYNOCHIS ‧ <choice><abbr>Idẽ</abbr><expan>Ide<ex>st</ex></expan></choice> de acutis <choice><abbr>febrib;</abbr><expan>febrib<ex>us</ex></expan></choice> et periculosis quae non habent ‧
+         </ab>
+         <pb xmlns="http://www.tei-c.org/ns/1.0" facs="#facs_vat_2" n="2"/>
+         <ab xmlns="http://www.tei-c.org/ns/1.0" facs="#facs_2_tr_1">
+            <lb facs="#facs_2_tr_1_tl_1" n="N001"/>anesin ‧ ut <choice><abbr>declinationẽ</abbr><expan>declinatione<ex>m</ex></expan></choice> indutiarum ‧ Sed in uno motu in eo perseuerant in peius cres¬
+            <lb facs="#facs_2_tr_1_tl_2" n="N002"/>cendo non desinunt ante <choice><abbr>creticũ</abbr><expan>creticu<ex>m</ex></expan></choice> <choice><abbr>diẽ</abbr><expan>die<ex>m</ex></expan></choice>; <choice><abbr>Idẽ</abbr><expan>ide<ex>st</ex></expan></choice> ante <choice><abbr>ternũ</abbr><expan>ternu<ex>m</ex></expan></choice> aut <choice><abbr>quintũ</abbr><expan>quintu<ex>m</ex></expan></choice> aut <choice><abbr>septimũ</abbr><expan>septimu<ex>m</ex></expan></choice> ‧ aut
+            <lb facs="#facs_2_tr_1_tl_3" n="N003"/><choice><abbr>nonũ</abbr><expan>nonu<ex>m</ex></expan></choice> aut <choice><abbr>undecimũ</abbr><expan>undecimu<ex>m</ex></expan></choice> ‧ siue <choice><abbr>tertiũ</abbr><expan>tertiu<ex>m</ex></expan></choice> <choice><abbr>decimũ</abbr><expan>decimu<ex>m</ex></expan></choice>; Aut satis <choice><abbr>septimũ</abbr><expan>septimu<ex>m</ex></expan></choice> <choice><abbr>decimũ</abbr><expan>decimu<ex>m</ex></expan></choice> ‧ quia difficile
+            <lb facs="#facs_2_tr_1_tl_4" n="N004"/><choice><abbr>ẽ</abbr><expan>e<ex>st</ex></expan></choice> ad <choice><abbr>nonũ</abbr><expan>nonu<ex>m</ex></expan></choice> <choice><abbr>decimũ</abbr><expan>decimu<ex>m</ex></expan></choice> aut ad <choice><abbr>uicesimũ</abbr><expan>uicesimu<ex>m</ex></expan></choice> <choice><abbr>ꝑuenientes</abbr><expan>p<ex>er</ex>uenientes</expan></choice> ‧ <choice><abbr>idẽ</abbr><expan>ide<ex>st</ex></expan></choice> crisin faciant ‧ Aut uitae ‧
+            <lb facs="#facs_2_tr_1_tl_5" n="N005"/>aut mortis ante <choice><abbr>enĩ</abbr><expan>eni<ex>m</ex></expan></choice> istis taliter <choice><abbr>frebrientib;</abbr><expan>frebrientib<ex>us</ex></expan></choice> Aut uincit ‧ aut uincitur pugnando
+            <lb facs="#facs_2_tr_1_tl_6" n="N006"/>natura ‧ et hoc maxime in istis <choice><abbr>febrib;</abbr><expan>febrib<ex>us</ex></expan></choice> synochis <choice><abbr>tã</abbr><expan>ta<ex>m</ex></expan></choice> acutis et asperis ‧ et artificis me¬
+            <lb facs="#facs_2_tr_1_tl_7" n="N007"/>dici <choice><abbr>probat̃</abbr><expan>probat<ex>ur</ex></expan></choice> peritia; Ita ut congrue succurrat ‧ et auxilietur <choice><abbr>antequã</abbr><expan>antequa<ex>m</ex></expan></choice> uincatur ‧
+            <lb facs="#facs_2_tr_1_tl_8" n="N008"/><choice><abbr>ꝑpertuis</abbr><expan>p<ex>er</ex>petuis</expan></choice> <choice><abbr>febrib;</abbr><expan>febrib<ex>us</ex></expan></choice> pugnando natura; SINOCHUM SIC COGNOSCIS ‧ Quod in xxiiii<hi rend="sup">or</hi>
+            <lb facs="#facs_2_tr_1_tl_9" n="N009"/>diei noctisquae horis non faciat ‧ anesin ‧ si uero missionem ‧ <choice><abbr>idẽ</abbr><expan>ide<ex>st</ex></expan></choice> <choice><abbr>ñ</abbr><expan>n<ex>on</ex></expan></choice> declinet ‧ sed in¬
+            <lb facs="#facs_2_tr_1_tl_10" n="N010"/>eodem motu <choice><abbr>ꝑmanet</abbr><expan>p<ex>er</ex>manet</expan></choice>; Aut magis acrior inuenitur ‧ aut si in aequalem aut tur¬
+            <lb facs="#facs_2_tr_1_tl_11" n="N011" break='no'/><choice><abbr>bulentũ</abbr><expan>bulentu<ex>m</ex></expan></choice> fuerit <choice><abbr>augm̃tu</abbr><expan>augm<ex>en</ex>tu</expan></choice> ‧ scito longinquiorem <choice><abbr>febrẽ</abbr><expan>febre<ex>m</ex></expan></choice> <choice><abbr>futurã</abbr><expan>futura<ex>m</ex></expan></choice> et non sine periculo;
+         </ab>
+      </body>
+  </text>
+</TEI>

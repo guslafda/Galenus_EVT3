@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title>Galenus Einsiedeln</title>
+				<respStmt>
+					<resp>Encoding performed by</resp>
+					<name>David Lafage</name>
+				</respStmt>
+			</titleStmt>
+			<publicationStmt>
+				<p>The publication is part of a course at Lund University.</p>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc>
+					<msIdentifier>
+						<country>Switzerland</country>
+						<settlement>Einsiedeln</settlement>
+						<repository>Stiftsbibliothek</repository>
+						<idno type="shelfmark">Codex 304(514)</idno>
+						<idno type="DOI">10.5076/e-codices-sbe-0304</idno>
+						<idno type="URI">https://www.e-codices.unifr.ch/en/list/one/sbe/0304</idno>
+						<msName>Medical Tracts</msName>
+					</msIdentifier>
+					<physDesc>
+						<objectDesc form="codex">
+							<supportDesc material="perg">
+								<support>
+									<material>Parchment</material>
+								</support>
+								<extent>
+									2 + 234 + 2 pp.
+									<dimensions unit="cm" type="leaf">
+										<height quantity="25">25</height>
+										<width quantity="15.7">15.7</width>
+									</dimensions>
+								</extent>
+							</supportDesc>
+						</objectDesc>
+					</physDesc>
+					<history>
+						<origin>
+							<origDate notBefore="0701" notAfter="0900">
+								8th–9th century
+							</origDate>
+							<origPlace>Churrätien (Chur?)</origPlace>
+						</origin>
+					</history>
+				</msDesc>
+				<listWit>
+					<witness xml:id="E" corresp="galenus_einsiedeln.xml">
+						Einsiedeln
+					</witness>
+					<witness xml:id="V" corresp="galenus_vaticanus.xml">
+						Vaticanus
+					</witness>
+				</listWit>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<facsimile>
+	 <surface xml:id="facs_1" corresp="#img_0001" n="004">
+		  <graphic url="https://media.e-codices.ch/iip/sbe/sbe-0304/sbe-0304_004.jp2/full/full/0/default.jpg"/>
+	 </surface>
+
+	 <surface xml:id="facs_2" corresp="#img_0002" n="005">
+		  <graphic url="https://media.e-codices.ch/iip/sbe/sbe-0304/sbe-0304_005.jp2/full/full/0/default.jpg"/>
+	 </surface>
+	</facsimile>
+	<text>
+		<body>
+			<pb xmlns="http://www.tei-c.org/ns/1.0" facs="#facs_1" n="1" xml:id="img_0001"/>
+			<ab xmlns="http://www.tei-c.org/ns/1.0" facs="#facs_1_tr_2">
+				<lb facs="#facs_1_tr_2_tl_1" n="N001"/>[...] NUNC VERO INCIPIAMUS DICERE DE ACU¬
+				<lb facs="#facs_1_tr_2_tl_2" n="N002"/>TIS <choice><abbr>FEBRIB;</abbr><expan>FEBRIB<ex>US</ex></expan></choice> ET PERICULOSIS;
+				<lb facs="#facs_1_tr_2_tl_3" n="N003"/><hi rend='flourished-initial'>S</hi>inocus ‧ id est quę non habent anesin ‧ uel declina¬
+				<lb facs="#facs_1_tr_2_tl_4" n="N004" break='no'/><choice><abbr>tionẽ</abbr><expan>tione<ex>m</ex></expan></choice> indutiarum sed uno moto in <choice><abbr>eodẽ</abbr><expan>eode<ex>m</ex></expan></choice> perse¬
+				<lb facs="#facs_1_tr_2_tl_5" n="N005"/>uerant uel in peius crescendo non desinent.
+				<lb facs="#facs_1_tr_2_tl_6" n="N006"/>anecreticum diem ‧ id est ante ternum <del rend="erasure"><gap reason="illegible"/></del>
+				<lb facs="#facs_1_tr_2_tl_7" n="N007"/><del rend="erasure"><gap reason="illegible"/></del> aut quintum ‧ aut septimum aut
+				<lb facs="#facs_1_tr_2_tl_8" n="N008"/>nonum aut undecimum ‧ aut satis septimum
+				<lb facs="#facs_1_tr_2_tl_9" n="N009"/>decimum quia difficile est ut ad nona deci¬
+				<lb facs="#facs_1_tr_2_tl_10" n="N010"/>ma aut ad <choice><abbr>uicensimũ</abbr><expan>uicensimu<ex>m</ex></expan></choice> <choice><abbr>diẽ</abbr><expan>die<ex>m</ex></expan></choice> peruenientis <choice><abbr>hu</abbr><expan>hu<ex>ius</ex></expan></choice>
+				<lb facs="#facs_1_tr_2_tl_11" n="N011"/>crisin <choice><abbr>idẽ</abbr><expan>ide<ex>m</ex></expan></choice> indicium faciunt uita et ut mor¬
+				<lb facs="#facs_1_tr_2_tl_12" n="N012"/>tis apatię enim istis taliter <choice><abbr>febrientib;</abbr><expan>febrientib<expan><ex>us</ex></expan></expan></choice>
+				<lb facs="#facs_1_tr_2_tl_13" n="N013"/>aut uincit aut uincitur po<subt><del rend='erasure'><gap reason='illegible'></gap></del><add place='above'>r</add></subt>gando fisis id est
+				<lb facs="#facs_1_tr_2_tl_14" n="N014"/>corporis <choice><abbr>naturã</abbr><expan>natura<ex>m</ex></expan></choice> ‧ et hic maximis istis fe¬
+				<lb facs="#facs_1_tr_2_tl_15" n="N015" break="no"/><choice><abbr>brib;</abbr><expan>brib<ex>us</ex></expan></choice> sinocus tam agutis et aspecis arteficis
+				<lb facs="#facs_1_tr_2_tl_16" n="N016"/>medici probabitur pericia aut congriis
+				<lb facs="#facs_1_tr_2_tl_17" n="N017"/>medicamine beneficiis armatus succurrat
+				<lb facs="#facs_1_tr_2_tl_18" n="N018"/>et auxilietur antequam lari sed et uincatur
+				<lb facs="#facs_1_tr_2_tl_19" n="N019"/>perpetuis <choice><abbr>febrib;</abbr><expan>febrib<ex>us</ex></expan></choice> prepugnando natur<app type='alternative'><rdg>a</rdg><rdg>ę</rdg></app>:
+				<lb facs="#facs_1_tr_2_tl_20" n="N020"/>sinocum ergo sic cognoscis primo quod in uigin¬
+				<lb facs="#facs_1_tr_2_tl_21" n="N021"/>ti quattuor dies ‧ noctisque oris ‧ non faciunt
+			</ab>
+			<pb xmlns="http://www.tei-c.org/ns/1.0" facs="#facs_2" n="2" xml:id="img_0002"/>
+			<ab xmlns="http://www.tei-c.org/ns/1.0" facs="#facs_2_tr_1">
+				<lb facs="#facs_2_tr_1_tl_1" n="N001"/>anesin id est declinit nec derenit sed in eo¬
+				<lb facs="#facs_2_tr_1_tl_2" n="N002"/>dem motu permanit aut magis agrior in¬
+				<lb facs="#facs_2_tr_1_tl_3" n="N003"/>uenitur aut si in <choice><abbr>aequalẽ</abbr><expan>aequale<ex>m</ex></expan></choice> aut turbolentum
+				<lb facs="#facs_2_tr_1_tl_4" n="N004"/>fecerint ‧ scito longiorem <choice><abbr>futurã</abbr><expan>futura<ex>m</ex></expan></choice> <choice><abbr>febrẽ</abbr><expan>febre<ex>m</ex></expan></choice> et non sine
+				<lb facs="#facs_2_tr_1_tl_5" n="N005"/>pericolo; [...]
+			</ab>
+		</body>
+	</text>
+</TEI>
