@@ -19,10 +19,8 @@
     font-style: italic;
 }
 
-*[rend="erasure"] {
-    display: inline-block;
-    min-width: 1em;
-    min-height: 0.8em;
+*[rend="erasure"]::before {
+    content: "\00a0\00a0\00a0";
     background-color: rgb(70, 70, 70);
 }
 
