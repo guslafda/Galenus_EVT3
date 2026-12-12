@@ -20,6 +20,9 @@
 }
 
 *[rend="erasure"] {
+    display: inline-block;
+    min-width: 1em;
+    min-height: 0.8em;
     background-color: rgb(70, 70, 70);
 }
 
